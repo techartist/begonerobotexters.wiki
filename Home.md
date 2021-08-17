@@ -1,3 +1,3 @@
 Welcome to the begonerobotexters wiki!
 
-[textnow://profile](textnow://profile)
+<a href="textnow://profile">textnow://profile</a>
